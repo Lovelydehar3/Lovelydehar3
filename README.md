@@ -56,13 +56,6 @@
 
 ---
 
-## 🏆 **GitHub Trophies**
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Lovelydehar3&theme=dracula&no-frame=false&no-bg=false&margin-w=5"/>
-</p>
-
----
-
 ## 📈 **GitHub Activity Graph**
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lovelydehar3&theme=react-dark&hide_border=false"/>
