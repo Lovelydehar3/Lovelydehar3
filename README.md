@@ -46,16 +46,6 @@
 </p>
 
 ---
-
-## 📊 **GitHub Stats**
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lovelydehar3&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true" height="180em"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lovelydehar3&theme=midnight-purple&hide_border=false" height="180em"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lovelydehar3&theme=midnight-purple&layout=compact&hide_border=false" height="150em"/>
-</p>
-
----
-
 ## 📈 **GitHub Activity Graph**
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lovelydehar3&theme=react-dark&hide_border=false"/>
