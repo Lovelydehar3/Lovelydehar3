@@ -60,13 +60,6 @@
 
 ---
 
-## 🔝 **Top Contributed Repositories**
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=Lovelydehar3&limit=5&theme=tokyonight&combine_all_yearly_contributions=true"/>
-</p>
-
----
-
 ## 🧠 **Fun Facts**
 - 🔭 I’m currently learning **React + Redux Advanced Concepts**
 - 💬 Ask me about **JavaScript, Python, or Data Visualization**
