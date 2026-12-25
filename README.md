@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lovelydehar3"><img src="./assets/github.svg" width="28" height="28" alt="GitHub" title="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/lovepreet-singh-6200a8287/"><img src="./assets/linkedin.svg" width="28" height="28" alt="LinkedIn" title="LinkedIn" /></a>
-  <a href="mailto:lovepreetsingh73437@gmail.com"><img src="./assets/email.svg" width="28" height="28" alt="Email" title="Email" /></a>
-  <a href="https://www.instagram.com/lovely_dehar/"><img src="./assets/instagram.svg" width="28" height="28" alt="Instagram" title="Instagram" /></a>
-  <a href="https://www.reddit.com/u/lovely_dehar/s/AWQfkAWOmK"><img src="./assets/reddit.svg" width="28" height="28" alt="Reddit" title="Reddit" /></a>
+  <a href="https://github.com/Lovelydehar3"><img src="https://cdn.simpleicons.org/github/E6EDF3" width="28" height="28" alt="GitHub" title="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/lovepreet-singh-6200a8287/"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-plain.svg" width="28" height="28" alt="LinkedIn" title="LinkedIn" /></a>
+  <a href="mailto:lovepreetsingh73437@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="28" height="28" alt="Email" title="Email" /></a>
+  <a href="https://www.instagram.com/lovely_dehar/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="28" height="28" alt="Instagram" title="Instagram" /></a>
+  <a href="https://www.reddit.com/u/lovely_dehar/s/AWQfkAWOmK"><img src="https://cdn.simpleicons.org/reddit/FF4500" width="28" height="28" alt="Reddit" title="Reddit" /></a>
 </p>
 
 ---
@@ -31,43 +31,43 @@
 ### Languages
 
 <p>
-  <img src="./assets/python.svg" width="44" height="44" alt="Python" title="Python" />
-  <img src="./assets/cpp.svg" width="44" height="44" alt="C++" title="C++" />
-  <img src="./assets/javascript.svg" width="44" height="44" alt="JavaScript" title="JavaScript" />
-  <img src="./assets/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript" />
-  <img src="./assets/sql.svg" width="44" height="44" alt="SQL" title="SQL" />
-  <img src="./assets/kotlin.svg" width="44" height="44" alt="Kotlin" title="Kotlin" />
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="40" height="40" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus/659AD2" width="40" height="40" alt="C++" title="C++" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="40" height="40" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript/3178C6" width="40" height="40" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="40" height="40" alt="SQL" title="SQL" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/kotlin/7F52FF" width="40" height="40" alt="Kotlin" title="Kotlin" />
 </p>
 
 ### Data Science & Machine Learning
 
 <p>
-  <img src="./assets/pandas.svg" width="44" height="44" alt="Pandas" title="Pandas" />
-  <img src="./assets/numpy.svg" width="44" height="44" alt="NumPy" title="NumPy" />
-  <img src="./assets/matplotlib.svg" width="44" height="44" alt="Matplotlib" title="Matplotlib" />
-  <img src="./assets/seaborn.svg" width="44" height="44" alt="Seaborn" title="Seaborn" />
+  <img src="https://cdn.simpleicons.org/pandas/E6EDF3" width="40" height="40" alt="Pandas" title="Pandas" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/numpy/4DABCF" width="40" height="40" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib" title="Matplotlib" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/mwaskom/seaborn/master/doc/_static/logo-mark-darkbg.svg" width="40" height="40" alt="Seaborn" title="Seaborn" />
 </p>
 
 ### Web Development
 
 <p>
-  <img src="./assets/html.svg" width="44" height="44" alt="HTML" title="HTML" />
-  <img src="./assets/css.svg" width="44" height="44" alt="CSS" title="CSS" />
-  <img src="./assets/react.svg" width="44" height="44" alt="React" title="React" />
-  <img src="./assets/tailwind.svg" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS" />
-  <img src="./assets/nodejs.svg" width="44" height="44" alt="Node.js" title="Node.js" />
-  <img src="./assets/express.svg" width="44" height="44" alt="Express" title="Express" />
-  <img src="./assets/mongodb.svg" width="44" height="44" alt="MongoDB" title="MongoDB" />
+  <img src="https://cdn.simpleicons.org/html5/E34F26" width="40" height="40" alt="HTML" title="HTML" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/css/8E6FD1" width="40" height="40" alt="CSS" title="CSS" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/react/61DAFB" width="40" height="40" alt="React" title="React" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="40" height="40" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/express/E6EDF3" width="40" height="40" alt="Express" title="Express" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mongodb/47A248" width="40" height="40" alt="MongoDB" title="MongoDB" />
 </p>
 
 ### Tools & Workflow
 
 <p>
-  <img src="./assets/git.svg" width="44" height="44" alt="Git" title="Git" />
-  <img src="./assets/github.svg" width="44" height="44" alt="GitHub" title="GitHub" />
-  <img src="./assets/vscode.svg" width="44" height="44" alt="VS Code" title="VS Code" />
-  <img src="./assets/jupyter.svg" width="44" height="44" alt="Jupyter" title="Jupyter" />
-  <img src="./assets/streamlit.svg" width="44" height="44" alt="Streamlit" title="Streamlit" />
+  <img src="https://cdn.simpleicons.org/git/F05032" width="40" height="40" alt="Git" title="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/E6EDF3" width="40" height="40" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code" title="VS Code" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/jupyter/F37626" width="40" height="40" alt="Jupyter" title="Jupyter" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="40" height="40" alt="Streamlit" title="Streamlit" />
 </p>
 
 ---
