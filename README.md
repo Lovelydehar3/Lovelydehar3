@@ -1,71 +1,85 @@
-
-<!-- 🌟 Awesome GitHub Profile README 🌟 -->
-<h1 align="center">Hi 👋, I'm Lovepreet Singh</h1>
-<h3 align="center">A Passionate Developer & Tech Enthusiast 🚀</h3>
+<h2 align="center">Hi, I'm Lovepreet Singh</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=9B59B6&width=435&lines=MERN+Stack+Developer;Python+Data+Analyst;Open+Source+Contributor;Tech+Explorer+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=30&lines=MERN+stack+developer;Retrieval-augmented+question+answering;Exploratory+data+analysis" alt="MERN stack developer, retrieval-augmented question answering, exploratory data analysis"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/lovepreet-singh-6200a8287/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:lovepreetsingh73437@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email"/></a>
 </p>
 
 ---
 
-## 🌐 **Connect with Me**
-<p align="center">
-  <a href="https://www.linkedin.com/in/lovepreet-singh-6200a8287/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:lovepreetsingh73437@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.reddit.com/u/lovely_dehar/s/AWQfkAWOmK"><img src="https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white"/></a>
-  <a href="https://www.instagram.com/lovely_dehar/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"/></a>
+### About
+
+- CSE undergraduate at Guru Nanak Dev Engineering College, Ludhiana
+- I build web applications and work on applied AI and data analysis projects
+- My work spans full-stack web development, retrieval-augmented question answering and exploratory data analysis
+
+---
+
+### Tech stack
+
+**Languages and web**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,py,kotlin,react,nodejs,express,mongodb,vite,tailwind,git,github&theme=dark&perline=12" alt="JavaScript, TypeScript, Python, Kotlin, React, Node.js, Express, MongoDB, Vite, Tailwind CSS, Git, GitHub"/>
+</p>
+
+**AI and retrieval**
+
+<p>
+  <img src="https://img.shields.io/badge/Ollama-161B22?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/Nomic_Embeddings-161B22?style=for-the-badge" alt="Nomic embeddings"/>
+  <img src="https://img.shields.io/badge/ChromaDB-161B22?style=for-the-badge" alt="ChromaDB"/>
+  <img src="https://img.shields.io/badge/LangGraph-161B22?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/Langfuse-161B22?style=for-the-badge" alt="Langfuse"/>
+</p>
+
+**Data analysis**
+
+<p>
+  <img src="https://img.shields.io/badge/Jupyter-161B22?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Matplotlib-161B22?style=for-the-badge" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-161B22?style=for-the-badge" alt="Seaborn"/>
 </p>
 
 ---
 
-## 💻 **Tech Stack**
+### Selected work
+
+**[Balaji Tour and Travel](https://github.com/Lovelydehar3/Balaji-Tour-and-Travel)**<br/>
+SEO-focused Himachal travel booking and taxi platform.<br/>
+`React` `TypeScript` `Vite` `Tailwind CSS`
+
+**[Campus Policy and Exam Rules Assistant](https://github.com/Lovelydehar3/lovepreet-singh-rag-capstone)**<br/>
+Retrieval-augmented Q&A with metadata-filtered retrieval, citation verification and observability.<br/>
+`Ollama` `Nomic embeddings` `ChromaDB` `LangGraph` `Langfuse`
+
+**[TechPlus](https://github.com/Lovelydehar3/TechPlus)**<br/>
+Application for tech news, hackathons and learning resources.<br/>
+`MongoDB` `Express` `React` `Node.js`
+
+**[Movie Dataset Insights](https://github.com/Lovelydehar3/Movie-Dataset-Insights)**<br/>
+Exploratory data analysis of a movie dataset.<br/>
+`Data analysis`
+
+**[DeharPlayer](https://github.com/Lovelydehar3/DeharPlayer)**<br/>
+Android video and music player.<br/>
+`Kotlin` `Android`
+
+---
+
+### GitHub stats
+
 <p align="center">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-  <br/>
-  <!-- Frameworks -->
-  <img src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-  <img src="https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <br/>
-  <!-- Tools -->
-  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lovelydehar3&show_icons=true&theme=github_dark" alt="GitHub statistics"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=Lovelydehar3&theme=github-dark-blue" alt="GitHub streak"/>
 </p>
 
----
-## 📈 **GitHub Activity Graph**
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lovelydehar3&theme=react-dark&hide_border=false"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lovelydehar3&layout=compact&theme=github_dark" alt="Most used languages"/>
 </p>
-
----
-
-## ✍️ **Random Dev Quote**
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"/>
-</p>
-
----
-
-## 🧠 **Fun Facts**
-- 🔭 I’m currently learning **React + Redux Advanced Concepts**
-- 💬 Ask me about **JavaScript, Python, or Data Visualization**
-- 🌱 Currently exploring **AI + Web Integration**
-- ⚡ Fun fact: *I debug more than I sleep 😄*
-
----
-
-
