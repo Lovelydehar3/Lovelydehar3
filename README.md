@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lovelydehar3"><img src="https://cdn.simpleicons.org/github/E6EDF3" width="28" height="28" alt="GitHub" title="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/lovepreet-singh-6200a8287/"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-plain.svg" width="28" height="28" alt="LinkedIn" title="LinkedIn" /></a>
-  <a href="mailto:lovepreetsingh73437@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="28" height="28" alt="Email" title="Email" /></a>
-  <a href="https://www.instagram.com/lovely_dehar/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="28" height="28" alt="Instagram" title="Instagram" /></a>
+  <a href="https://github.com/Lovelydehar3"><img src="https://cdn.simpleicons.org/github/E6EDF3" width="28" height="28" alt="GitHub" title="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/lovepreet-singh-6200a8287/"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-original.svg" width="28" height="28" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lovepreetsingh73437@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="28" height="28" alt="Email" title="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/lovely_dehar/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="28" height="28" alt="Instagram" title="Instagram" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.reddit.com/u/lovely_dehar/s/AWQfkAWOmK"><img src="https://cdn.simpleicons.org/reddit/FF4500" width="28" height="28" alt="Reddit" title="Reddit" /></a>
 </p>
 
@@ -31,42 +31,42 @@
 ### Languages
 
 <p>
-  <img src="https://cdn.simpleicons.org/python/3776AB" width="40" height="40" alt="Python" title="Python" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cplusplus/659AD2" width="40" height="40" alt="C++" title="C++" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="40" height="40" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/typescript/3178C6" width="40" height="40" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="40" height="40" alt="SQL" title="SQL" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="40" height="40" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus/659AD2" width="40" height="40" alt="C++" title="C++" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="40" height="40" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript/3178C6" width="40" height="40" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="40" height="40" alt="SQL" title="SQL" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/kotlin/7F52FF" width="40" height="40" alt="Kotlin" title="Kotlin" />
 </p>
 
 ### Data Science & Machine Learning
 
 <p>
-  <img src="https://cdn.simpleicons.org/pandas/E6EDF3" width="40" height="40" alt="Pandas" title="Pandas" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/numpy/4DABCF" width="40" height="40" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib" title="Matplotlib" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/E6EDF3" width="40" height="40" alt="Pandas" title="Pandas" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/numpy/4DABCF" width="40" height="40" alt="NumPy" title="NumPy" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib" title="Matplotlib" />&nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/mwaskom/seaborn/master/doc/_static/logo-mark-darkbg.svg" width="40" height="40" alt="Seaborn" title="Seaborn" />
 </p>
 
 ### Web Development
 
 <p>
-  <img src="https://cdn.simpleicons.org/html5/E34F26" width="40" height="40" alt="HTML" title="HTML" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/css/8E6FD1" width="40" height="40" alt="CSS" title="CSS" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/react/61DAFB" width="40" height="40" alt="React" title="React" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="40" height="40" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/express/E6EDF3" width="40" height="40" alt="Express" title="Express" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/html5/E34F26" width="40" height="40" alt="HTML" title="HTML" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/css/8E6FD1" width="40" height="40" alt="CSS" title="CSS" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/react/61DAFB" width="40" height="40" alt="React" title="React" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="40" height="40" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/express/E6EDF3" width="40" height="40" alt="Express" title="Express" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/mongodb/47A248" width="40" height="40" alt="MongoDB" title="MongoDB" />
 </p>
 
 ### Tools & Workflow
 
 <p>
-  <img src="https://cdn.simpleicons.org/git/F05032" width="40" height="40" alt="Git" title="Git" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/github/E6EDF3" width="40" height="40" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code" title="VS Code" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/jupyter/F37626" width="40" height="40" alt="Jupyter" title="Jupyter" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" width="40" height="40" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/E6EDF3" width="40" height="40" alt="GitHub" title="GitHub" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code" title="VS Code" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/jupyter/F37626" width="40" height="40" alt="Jupyter" title="Jupyter" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="40" height="40" alt="Streamlit" title="Streamlit" />
 </p>
 
