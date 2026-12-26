@@ -20,7 +20,6 @@
 
 - B.Tech Computer Science & Engineering student at **Guru Nanak Dev Engineering College, Ludhiana**.
 - Building with **Python, SQL, and data science tools**.
-- Completed practical training in **Python with Data Science** and further learning in **LLMs and Generative AI** through Sabudh Foundation.
 - Interested in **RAG systems, applied AI, data analysis, and useful software applications**.
 - Also work with web technologies, including **JavaScript, React, and the MERN stack**.
 
